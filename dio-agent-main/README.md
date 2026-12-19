@@ -70,7 +70,7 @@ query = f"SELECT * FROM usuarios WHERE usuario = '{usuario}' AND senha = '{senha
 
 ### O que o agente encontrou
 
-| | |
+| Campo | Análise |
 |---|---|
 | **Vulnerabilidade** | SQL Injection (CWE-89) |
 | **Severidade** | 🔴 Crítico |
